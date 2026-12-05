@@ -1,0 +1,8 @@
+.env
+.env.local
+data.json
+data.json.tmp
+node_modules/
+.DS_Store
+~$*
+
